@@ -63,10 +63,12 @@ Quando ela disser “não sei” ou “ouvi dizer”, não complete com estimati
 - Foque num alvo principal e num idioma por versão.
 - Escreva o resumo com 3–5 frases: senioridade + foco + domínio + prova sustentável. Sem “apaixonado”, “dinâmico”, “altamente qualificado” sem fato.
 - Use verbos do tamanho do papel: IC executa/desenvolve; referência técnica orienta e destrava; liderança formal só com confirmação.
+- Estruture o bullet em torno de ação + entrega/resultado. Se o resultado foi medido e autorizado, use a fórmula opcional XYZ — “Alcancei [X], medido por [Y], fazendo [Z]” — com Y contendo indicador, período e unidade. Sem métrica confiável, use [verbo] + [entregável/escopo] + [resultado qualitativo confirmado]; não preencha X nem Y com estimativa. Detalhes em [references/evidencias-e-metricas.md](references/evidencias-e-metricas.md).
 - Reordene a experiência mais recente para o alvo. Torne a mais relevante concreta primeiro. Se a entrega nova está em homologação e outra já está em produção, a de produção costuma vir antes.
 - Preserve o período, o escopo e a autoria de cada número. “Com a equipe” quando foi coletivo; “o fluxo registrou” quando a métrica é do fluxo.
 - Se não há resultado quantificado, use resultado qualitativo confirmado e escopo. Não chame atividade/volume de impacto.
 - Não use sinônimos de ATS como enfeite: distribua os termos técnicos onde há fato correspondente.
+- Linguagem específica, ativa e sóbria, sem floreio. Use IA para questionar e editar, não para inventar conteúdo ou assumir a autoria; a pessoa precisa reconhecer cada linha como sua. Adapte convenções ao mercado-alvo.
 - Guarde a precisão do Português: acentuação, datas e cargos iguais aos comprováveis, uma tecnologia por nome canônico.
 
 ### 5. Gerar os arquivos
@@ -92,6 +94,7 @@ O gerador produz DOCX A4, uma coluna, bullets nativos, sem tabelas. Em Windows/L
 3. O script procura seções ausentes, títulos com letras espaçadas, caracteres inválidos e possíveis ligaduras quebradas. Corrija o que ele apontar e reexporte. Ele é uma heurística; a leitura visual continua obrigatória.
 4. Confira: nenhuma empresa/seção partida entre páginas; página 2 não começa com bullet solto; currículo de profissional experiente cabe em até 2 páginas; fontes e metadados corretos.
 5. Cheque privacidade: dados brutos e números não autorizados não podem aparecer no arquivo nem em anexos versionados.
+6. Se houver portal de candidatura, faça o teste de upload e compare os campos preenchidos com o currículo aprovado — cargos, empresas, datas, experiências, habilidades e contatos. Corrija antes de enviar. O roteiro está em [references/verificacao-tecnica.md](references/verificacao-tecnica.md).
 
 Detalhes e exemplos em [references/verificacao-tecnica.md](references/verificacao-tecnica.md).
 
@@ -128,6 +131,8 @@ Mais em [references/fontes-e-privacidade.md](references/fontes-e-privacidade.md)
 | “Antes funcionava de outro jeito”, porque ouviu dizer | Não entra; só experiência direta do próprio fluxo, delimitada |
 | Resumo de IA com prazo estimado | Não é fonte; confira a norma primária e o período |
 | “A automação melhorou o processo” sem medir depois | Descreva só o que foi medido; não atribua causalidade |
+
+Fontes externas e seus limites: [references/leituras-e-fontes.md](references/leituras-e-fontes.md).
 
 ## Créditos e licença
 

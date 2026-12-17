@@ -47,6 +47,28 @@ O script avisa:
 
 O script é heurístico. Não substitui ler as páginas renderizadas.
 
+## Validação pós-upload em portais
+
+Extrair bem o texto do PDF local não garante que o portal leu e preencheu corretamente. Plataformas variam entre ATS clássico e triagem semântica por IA. A Gupy, por exemplo, declara usar agentes de IA interpretativos e preenchimento automático a partir de PDF ou DOCX; também informa que Experiência e Habilidades são considerados na ordenação. Isso é comportamento documentado pela plataforma, não regra de todos os sistemas. Veja [leituras-e-fontes.md](leituras-e-fontes.md).
+
+Quando houver upload:
+
+1. Guarde o arquivo aprovado e envie uma cópia para o portal.
+2. Antes de concluir, compare os dados preenchidos com o currículo: nome e contato, empresas, cargos, datas, formação, experiência e habilidades. Corrija o que veio errado, faltando ou trocado.
+3. Complete Experiência e Habilidades com fatos confirmados. Use o vocabulário da vaga só onde houver correspondência real; não faça repetição artificial, texto oculto ou “enfeite” de palavras-chave.
+4. Se a plataforma usa campos estruturados, mantenha o perfil atualizado: um PDF bonito não corrige um campo vazio ou incorreto.
+5. Reabra o perfil ou a candidatura e confirme que as correções persistiram.
+
+## Rubrica de edição
+
+Critérios adaptados de Harvard MCS. A própria fonte ressalva que diretrizes variam por país; isto não é regra de ATS.
+
+- O texto é específico, ativo, sóbrio e baseado em fatos — com medida e contexto quando há dados confirmados?
+- Cada bullet deixa claro o que a pessoa fez, em que escopo e o que mudou, sem inventar resultado?
+- O formato é consistente e fácil de escanear? Ortografia, gramática, cargos, datas e contatos foram revisados?
+- A IA foi usada para questionar e editar, sem substituir a autoria? A pessoa reconhece cada linha como sua?
+- As convenções foram adaptadas ao país e ao mercado-alvo, em vez de copiadas de outro contexto?
+
 ## Checklist de QA
 
 1. DOCX abre e renderiza sem corte; parágrafos/bullets corretos.
@@ -56,6 +78,7 @@ O script é heurístico. Não substitui ler as páginas renderizadas.
 5. Conferir página a página: nenhum título órfão no rodapé, nenhuma empresa partida, foto (se houver) não cobre texto.
 6. Confirmar metadados de título/autor e conferir se não há rastros de rascunho, comentário ou número não autorizado.
 7. Se o arquivo tem mais de 2 páginas, corte repetição e detalhes antigos antes de diminuir a fonte.
+8. Aplicar a rubrica de edição e, quando houver portal, a validação pós-upload.
 
 ## Testes do script
 

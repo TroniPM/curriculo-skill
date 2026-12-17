@@ -16,6 +16,7 @@ Derivada de [`manoagois/curriculo-skill`](https://github.com/manoagois/curriculo
 - **Privacidade operacional:** currículos, dados brutos e notas sensíveis ficam em pasta local ignorada pelo Git; número interno exige autorização e cuidado de unidade.
 - **Portabilidade:** exportação DOCX → PDF por LibreOffice/Word ou Pages; o gerador não força uma máquina macOS.
 - **Verificação automatizada da extração:** `scripts/verificar_texto.py` detecta títulos fragmentados, seções ausentes, caracteres inválidos e possíveis ligaduras quebradas.
+- **Redação e triagem com limites explícitos:** fórmula XYZ opcional com travas, validação pós-upload em portais e leituras comentadas em `references/leituras-e-fontes.md`.
 - **Banca calibrada:** os seis leitores devem distinguir lacuna de mensuração de falha de redação; “contra” da diretoria sem resultado numérico pode ser um veredito legítimo.
 - **Gerador ajustado:** títulos de seção sem espaçamento entre letras, para saírem inteiros no texto extraído do PDF.
 
@@ -37,6 +38,7 @@ SKILL/
   references/
     evidencias-e-metricas.md
     fontes-e-privacidade.md
+    leituras-e-fontes.md
     verificacao-tecnica.md
   scripts/
     verificar_texto.py

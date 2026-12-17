@@ -39,6 +39,25 @@ Não misture códigos no mesmo verbo. Um resultado do sistema não se torna indi
 
 Evite superlativos (“único”, “o primeiro”, “líder nacional”) sem prova. Evite “responsável por” para resultados coletivos.
 
+### Fórmula XYZ — opcional e com travas
+
+Quando houver um resultado confirmado, o bullet pode seguir esta estrutura:
+
+> [verbo no escopo real] + [resultado X confirmado] + medido por [Y: indicador, período e unidade] + fazendo [Z: o que a pessoa fez].
+
+- **X** precisa ser fato confirmado, não impressão nem promessa.
+- **Y** só entra se foi realmente medido e, quando for número interno, autorizado para divulgação. Sem medição confiável, não invente percentual, média ou baseline.
+- **Z** precisa descrever a ação real; se o resultado foi coletivo, escreva “com a equipe”; se a métrica é do sistema, não a apresente como resultado individual.
+- A fórmula é uma opção de clareza, não uma exigência. Sem métrica confiável, use: **[verbo] + [entregável ou escopo] + [resultado qualitativo confirmado]**.
+- Prefira o verbo que a pessoa sustenta a “Responsável por…”. Não transforme atividade ou volume em impacto.
+
+Exemplos hipotéticos:
+
+- Com métrica confirmada: “Reduzi [X] em [Y] ([período e unidade]) ao [Z].”
+- Sem métrica: “Documentei [processo] e padronizei [entregável], eliminando [retrabalho confirmado].”
+
+A fórmula XYZ é uma heurística de redação atribuída a Laszlo Bock (2014); não é regra oficial do Google nem de ATS. Fontes e limites em [leituras-e-fontes.md](leituras-e-fontes.md).
+
 ## 4. Como levantar métricas sem constranger
 
 Pergunte em bloco, preferencialmente múltipla escolha ou resposta única:
