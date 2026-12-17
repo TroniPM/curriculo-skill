@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+
+# Nunca versione currículos reais, dados internos ou relatórios de clientes.
+/dados-sigilosos/
+/curriculo-mestre/
+/Profile.pdf
+/*.docx
+/*.pdf
+/exemplo/*.docx
+/exemplo/*.pdf
