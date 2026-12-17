@@ -13,6 +13,7 @@ Consultado em 16/12/2026. Este arquivo registra o que aproveitamos de fontes ext
 ### Gupy — Como cadastrar meu currículo na plataforma da Gupy: guia completo
 
 - Fonte: https://www.gupy.io/blog-do-emprego/curriculo-gupy
+- A Gupy anunciou a aquisição da Kenoby; o anúncio oficial afirma que “a Kenoby agora é Gupy”: https://www.gupy.io/blog-do-emprego/kenoby-agora-e-gupy
 - Publicado em 29/10/2026; consultado em 16/12/2026.
 - O que aproveitamos: a plataforma declara aceitar PDF, `.doc` e `.docx` para preenchimento automático; diz usar agentes de IA interpretativos, não apenas leitura de palavras-chave; informa que Experiência e Habilidades são campos considerados na ordenação; orienta revisar o preenchimento automático.
 - Limites: é documento da própria fornecedora, específico da Gupy e sujeito a mudanças. Não comprova o comportamento de todos os ATS nem promete aprovação. Justifica a validação pós-upload, não a cópia cega de palavras-chave.

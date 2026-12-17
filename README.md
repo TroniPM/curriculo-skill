@@ -17,7 +17,7 @@ Derivada de [`manoagois/curriculo-skill`](https://github.com/manoagois/curriculo
 - **Portabilidade:** exportação DOCX → PDF por LibreOffice/Word ou Pages; o gerador não força uma máquina macOS.
 - **Verificação automatizada da extração:** `scripts/verificar_texto.py` detecta títulos fragmentados, seções ausentes, caracteres inválidos e possíveis ligaduras quebradas.
 - **Redação e triagem com limites explícitos:** fórmula XYZ opcional com travas, validação pós-upload em portais e leituras comentadas em `references/leituras-e-fontes.md`.
-- **Banca calibrada:** os seis leitores devem distinguir lacuna de mensuração de falha de redação; “contra” da diretoria sem resultado numérico pode ser um veredito legítimo.
+- **Banca calibrada:** seis leitores independentes, incluindo triagem de portal simulada, líder técnico e auditor de evidências; distinguem lacuna de mensuração de falha de redação e têm guardrails de viés, nível e atribuição.
 - **Gerador ajustado:** títulos de seção sem espaçamento entre letras, para saírem inteiros no texto extraído do PDF.
 
 O detalhamento está em `SKILL.md` e em `references/`.
